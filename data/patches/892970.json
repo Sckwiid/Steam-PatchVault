@@ -1,8 +1,25 @@
 {
   "appid": 892970,
-  "generated_at": "2026-11-30T13:53:07.179Z",
+  "generated_at": "2026-12-01T21:20:49.817Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-892970-1850460852999237",
+      "appid": 892970,
+      "title": "Hotfix 1.0.32",
+      "version_detected": "1.0.32",
+      "date": "2026-11-30T14:52:30.000Z",
+      "type": "hotfix",
+      "content": "We've noticed some issues with alt-biomes, where Peaceful Meadows suddenly turned into Dark Meadows. This was obviously not ideal, so this hotfix should put things back the way they were. Please note: This patch is network compatible with 1.0.30 and later, so while console platforms might take some additional time to update to 1.0.32, you should still be able to access crossplay. Patch Notes: * Peaceful Meadows and Dark Meadows are back in their previous places * (Xbox only) Fixed a crash occurring on Quick Resume",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999237",
+      "source_type": "manual",
+      "keywords": [
+        "fix",
+        "network",
+        "ui",
+        "crash"
+      ]
+    },
     {
       "id": "steam-news-892970-1850460852985647",
       "appid": 892970,
@@ -177,25 +194,6 @@
       "keywords": [
         "fix",
         "crash"
-      ]
-    },
-    {
-      "id": "steam-news-892970-1843481262688942",
-      "appid": 892970,
-      "title": "Valheim 1.0 Has Arrived!",
-      "version_detected": "1.0",
-      "date": "2026-09-09T12:55:35.000Z",
-      "type": "hotfix",
-      "content": "The time has come to finally venture into the Deep North and Valheim 1.0. We know you’re most likely just itching to jump into the game, so we will not keep you with needless talk! If you have questions about mods and world saves, please do make sure to check out our 1.0 FAQ, otherwise we would like to show you our brand new launch trailer, and invite you read our patch notes below! Patch Notes – Valheim 1.0 Abbreviated Patch Notes: New Content: * New Biome – Deep North * 40+ New weapons * New bombs and ammunition * 4 New armour sets * 2 New capes * 2 New trinkets * New tools * 10+ New creatures * 80+ New buildable pieces * 5 New crafting related build pieces * 30+ New crafting materials * 20+ New food items * New locations * New music * New events * New mechanics * Upgradeable pockets * Achievements Fixes & Improvements: * New graphic setting for draw distance * Menu overhaul for hammer and serving tray * Magica cloth system added * Overhauled descriptions * Rebalanced enemy spawn chance in Ashlands * All hair and beard styles now available from start * Unity engine upgrade * Various fixes and improvements Detailed Patch Notes: New Mechanics: * The snow has fallen thick and deep; best clear it away before you can build! * On frozen seas and pond alike you had better watch your step * The Jotun have begun their invasion of Valheim – set out into the world to halt their advance * Traverse across heights easier with a grappling hook! * Travel to the outer edges of Valheim for a chance to discover alternate versions of earlier biomes * Find mysterious idols scattered throughout the world and bring them to a hidden forge for the possibility of upgrading your items further * Unlock new cinematics as you progress through the game * Visit Haldor to find upgrades to your inventory * Show off with achievements! Crafting: * Material: Bloodgold * Material: Crown Jewel * Material: Dead Pulp * Material: Elaking Hair Bundle * Material: Embers * Material: Frostcore * Material: Frostfire Essence * Material: Frozen Branch * Material: Hook * Material: Ice * Material: Leather Straps * Material: Liquid Frost * Material: Long Claws * Material: Moose Hide * Material: Moose Meat * Mat...",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262688942",
-      "source_type": "manual",
-      "keywords": [
-        "fix",
-        "balance",
-        "content",
-        "mod",
-        "ui",
-        "quest"
       ]
     }
   ]

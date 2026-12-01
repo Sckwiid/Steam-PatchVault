@@ -1,8 +1,26 @@
 {
   "appid": 108600,
-  "generated_at": "2026-11-30T13:53:07.179Z",
+  "generated_at": "2026-12-01T21:20:49.817Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-108600-1850460852999664",
+      "appid": 108600,
+      "title": "42.23.0 Pre-Release",
+      "version_detected": "42.23.0",
+      "date": "2026-11-30T16:40:06.000Z",
+      "type": "hotfix",
+      "content": "We’re rolling out another update for our Pre-Release branch today, a little earlier than we might usually, because it changes how and where mods can save data. This is an important (but necessary) change that will impact some mods, so we want to give modders ample time to update before we push the update to our Stable branch. Attention, Modders! With this update we are introducing ModStorage, giving each mod its own dedicated space for file storage. By using getModStorage(), mods can now read and write files through a small helper object to its own folder, named after its mod id. Because the mod id is now a file folder name, it has to work on every system, meaning your file folder name is limited to specific characters. These characters are okay to use: A-Z, a-z and 0-9, with a single dash, dot or underscore as separator. Do not use spaces, brackets or other symbols in the name. If your mod id doesn’t follow the pattern, your mod will still load, but you will see a warning at startup telling you what to change, and ModStorage is disabled for that mod until you do. Most mods should not be affected, and for mod that are, it should be a simple fix. If you have questions about this or any other changes then please let us know in the Project Zomboid Discord in the Modding section. We appreciate each and every modder out there, and we do our best to avoid disruptive changes where we can. If possible, please update your mods sooner rather than later, to help avoid confusion when 42.23 hits Stable. Attention, Mod Players! If you check out 42.23 on Pre-Release and find that one of your favourite mods has been affected by the changes, please inform the mod author (politely!) to make them aware. Thank you! How to update Project Zomboid to access Pre-Release Back up any Project Zomboid save games you want to come back to, just in case. Right-click Project Zomboid in your Steam Library. Select “Properties”. Under “Game Versions & Betas” select “Pre-Release” MAIN UPDATE CONTENT This version has been named 42.23.0-RC1 – meaning Release Candidate 1. If required, any next patch to the Pre-Release beta will be 42.23.0-RC2, and so on. For the full patch notes please visit the Proj...",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999664",
+      "source_type": "manual",
+      "keywords": [
+        "fix",
+        "content",
+        "mod",
+        "ui",
+        "quest"
+      ]
+    },
     {
       "id": "steam-news-108600-1848664643355564",
       "appid": 108600,
@@ -178,25 +196,6 @@
         "fix",
         "mod",
         "ui"
-      ]
-    },
-    {
-      "id": "steam-news-108600-1840310314338766",
-      "appid": 108600,
-      "title": "42.20.1 STABLE Hotfix Released",
-      "version_detected": "42.20.1",
-      "date": "2026-08-05T10:07:30.000Z",
-      "type": "hotfix",
-      "content": "While this update should not break saves, if you encounter any bugs please ensure you can replicate them on a fresh save with no mods installed before reporting them to our team here. MP Improved Lua checksum validation for multiplayer anti-cheat Fixed an issue that caused significant performance problems with chunk unloading on multiplayer servers This should fix most of the bugs players were getting on high-pop servers due to server lag Fixed errors and crashes that could occur when selecting Multiplayer while certain languages were selected Fixed an issue where vehicles could temporarily disappear for players after another player disconnected Fixed an issue that would allow broken B41 worlds to be hosted on B42 servers Fixed an issue where players switching from b41 to B42 could be met with a missing menu FIXES Improved memory usage by reusing discarded world data Fixed a memory leak that could lead to performance degradation and crashes over time If you continue to encounter an out of memory error in a new save, please submit a bug report with your logs and profiler video from debug so the team can investigate Fixed a rare exception that could occur during exploration TECHNICAL/DEBUG Added the ability for mods to write .json files Fixed percent symbol handling in translation files Mod translations should use %% to display % characters As always, discussions regarding this update can be found pinned to the Project Zomboid Discussions Forums here.",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840310314338766",
-      "source_type": "manual",
-      "keywords": [
-        "performance",
-        "bug",
-        "fix",
-        "multiplayer",
-        "mod",
-        "crash"
       ]
     }
   ]

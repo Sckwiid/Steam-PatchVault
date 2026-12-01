@@ -1,8 +1,23 @@
 {
   "appid": 739630,
-  "generated_at": "2026-11-30T13:53:07.179Z",
+  "generated_at": "2026-12-01T21:20:49.817Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-739630-1850460853003813",
+      "appid": 739630,
+      "title": "Announcing - Phasmophobia's December Update",
+      "version_detected": "",
+      "date": "2026-12-01T15:03:18.000Z",
+      "type": "content",
+      "content": "Welcome back, Ghost Hunters.It feels like just last week that we released the Resonance update for Phasmophobia, but we’re already back with news on the next update. Our final update of the year will launch December 8th, 2026 and bring with it the 42 Edgefield Road Rework, our Player Character Visual Update and last, but certainly not least, this year’s Winter’s Jest event, which will begin on 8th December and run until January 5th, 2026.Before we get into a few details of the above, we wanted to extend a thank you for the warm reception to the Resonance release. This was a huge update and included a lot of improvements and changes for the game, and we’re so pleased to hear that it’s ahem resonated with many of you. Please continue leaving feedback, and reporting any issues you may encounter, via our Help Centre so we can continue to improve the overall experience. 42 Edgefield Road ReworkAs announced earlier this year, as we continue renovations on all the house maps in Phasmophobia, our next reworked map will be 42 Edgefield Road.While this newest map rework follows the same pattern as those that came before - same overall map layout yet overhauled visuals - the reworked 42 Edgefield Road brings with it a variety of firsts for Phasmophobia, featuring some of the most unique interactions we’ve put together yet. While we won’t spoil any surprises, as seen in the above screenshot, 42 Edgefield Road has character to it and stories to be told. There’s plenty of secrets and surprises for an inquisitive Ghost Hunter to discover over many Contracts.With the map launching at the same time as Winter’s Jest, you can of course expect to see it decked out in holiday cheer with Krampus in pursuit before too long. We’re excited to welcome you in when the map launches on 8th December, 2026.Player Character Visual UpdateAt the same time we pull the curtain back on our latest reworked map, we’ll be launching our Player Character Visual Update. This is the next update in a line of updates that looks to improve the overall character experience of Phasmophobia. This particular update is our biggest since the initial Character Update in May, bringing with it a vast array of new cos...",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003813",
+      "source_type": "manual",
+      "keywords": [
+        "ui",
+        "event"
+      ]
+    },
     {
       "id": "steam-news-739630-1850460852986875",
       "appid": 739630,
@@ -162,22 +177,6 @@
       "keywords": [
         "bug",
         "fix",
-        "ui",
-        "event"
-      ]
-    },
-    {
-      "id": "steam-news-739630-1841579228678571",
-      "appid": 739630,
-      "title": "Phasmophobia v0.19.0.0 - Quality of Life Part 2",
-      "version_detected": "19.0.0",
-      "date": "2026-08-25T15:02:48.000Z",
-      "type": "content",
-      "content": "Welcome back, Ghost Hunters.Today we have released Phasmophobia v0.19.0.0, our latest update that brings with it the second part of our Quality of Life update. Full patch notes can be found below, and in-depth details on what’s new can be found in this blog.NewAdded new Restricted variants of the below maps.PrisonBrownstone High SchoolPoint HopeVideo Cameras, Photo Cameras and Sound Recorders will now indicate Duplicate evidence.Tier 1 Photo Cameras will display a yellow LED light.Tier 2 & 3 Photo Cameras and all Tiers of Video Cameras will display faded text rather than the usual bold white text.Tier 1 Sound Recorder will lower the brightness of the Volume indicators.Tier 2 & 3 Sound Recorders will display faded sound waves.The Journal will now display other player selections of Evidence and Ghost Type.The Keys section in the Journal has been replaced with Items We’ve Found, this new section will show keys, the bone and seasonal event collectables.Added the ability to select the Ghost Type in a Custom Difficulty which will set the multiplier to 0.Added a new Legacy Badge section to the Customisation shop to allow you to edit your badge at any time.Players without a Legacy Badge will not see this option.Added a ‘Hold Use’ sticky note on the Training whiteboards.Dead players and dead player bodies will now look dead.Added unique video evidence text for shower and fuse box interactions.Added an icon to show whether a ghost name is male or female.The Evidence page will now highlight the required Ghost evidence when the player selects a Ghost type.ChangesPhoto and Video Camera screens will now disable when clipping through a wallWhen speaking, the speaker icon on ID cards will now function for all players, including local playerImprovements have been made to the VR character rig, allowing for more accurate and responsive movement.Players can now interact with a Spirit Box when not grabbed using Text Voice Recognition ModeCustom Difficulties with a 0 multiplier will no longer contribute towards any progress, such as achievements and leaflets.Pressing use while holding a lit T1 firelight will now use another, without having to wait for the animation to finish.When a p...",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228678571",
-      "source_type": "manual",
-      "keywords": [
-        "mod",
         "ui",
         "event"
       ]
