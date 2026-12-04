@@ -1,8 +1,24 @@
 {
   "appid": 294100,
-  "generated_at": "2026-12-03T02:31:19.875Z",
+  "generated_at": "2026-12-04T04:27:46.924Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-294100-1851095567575126",
+      "appid": 294100,
+      "title": "Update 1.7 is out now",
+      "version_detected": "1.7",
+      "date": "2026-12-03T21:20:32.000Z",
+      "type": "content",
+      "content": "Hi there, update 1.7 is out now! RimWorld has officially moved from Unity to the Waylith Engine, our own in-house engine built by Ludeon Studios on the BRUTAL framework. This is one of the biggest technical changes in RimWorld's history. The game looks and plays exactly the same, but in our tests it runs 2-4x faster, from startup and load times with big mod lists to map generation, world generation, ticks-per-second, and just about everything else. You can read the original announcement here. Performance improvements Whether you're running a small vanilla colony or a huge multi-year settlement with 40 colonists and 100+ mods, RimWorld should feel noticeably smoother on 1.7. In our stress tests, a late-game colony ran at 2.2x better performance on 1.7 compared to 1.6, and a modpack with 1500 mods (!) went from 14 minutes to 6 minutes to load. (Your results may vary depending on your PC and mods.) If you do find an issue, please report it to the official RimWorld development Discord. Savegames, mods, and compatibility Your savegames and mods should just work with 1.7, you don't need to do anything. Savegames: Your 1.6 savegames will load on 1.7, and 1.7 saves also work if you go back to 1.6. Mods: The vast majority of mods work on 1.7 without any changes from the authors. Some may show up in yellow as “potentially unsupported” - this is only because the version number changed. Older PCs: If your PC is more than 12 years old and lacks support for the Vulkan graphics API, 1.7 may not run on it. In this case the game will let you know, and you can continue to play on 1.6. For modders Your mods shouldn’t need any changes to work on 1.7. However, once you’ve tested your mod, please publish a version marked as 1.7-compatible so the yellow warning goes away for players. If something doesn’t work the same way it did in 1.6, you can reach out for help on the official RimWorld development Discord. Something else? We teased it in our last announcement, but RimWorld isn't the only game on the new engine. We'll have more to share in the future. 👀 I hope you had a great 2026! - Tia & Ludeon Studios Website | X | BlueSky | Reddit | Facebook",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575126",
+      "source_type": "manual",
+      "keywords": [
+        "performance",
+        "mod",
+        "ui"
+      ]
+    },
     {
       "id": "steam-news-294100-1850460852991371",
       "appid": 294100,
@@ -163,24 +179,6 @@
         "mod",
         "ui",
         "event"
-      ]
-    },
-    {
-      "id": "steam-news-294100-1815034432907541",
-      "appid": 294100,
-      "title": "Update 1.6.4630 released",
-      "version_detected": "1.6.4630",
-      "date": "2025-10-31T15:30:18.000Z",
-      "type": "hotfix",
-      "content": "BOO! Happy Halloween! 🎃💀 On this spooky day, we’ve got a small RimWorld update loaded with fixes. They’re listed below in the changelog. This update should be compatible with all savegames and mods. Have a bug to report? You can share it with us on the official RimWorld development Discord. OoOoOoo, Tia 👻 Website | X | BlueSky | Reddit | Facebook Fixes Fix: Optimisation to JobGiver_BoardOrLeaveGravship. Fix: Animals can't fish on ocean water in some circumstances. Fix: Shuttles arriving to pick up a pawn on a pocket map will now land on the parent map instead. Fix: Grav engine floating orb graphic cut off at the top. Fix: Void structures could end up with negative progress. Fix: Shuttle leaving if all pawns on map enter a pocket map. Fix: Pawns sometimes wandering to (0, 0), especially with fleshmass hearts. Fix: Void provocation fails silently on maps which can't support harbinger trees. Fix: Void provocation wasn't bypassing earliest day requirements for incidents. Fix: Incorrect label on ghoul/shambler discovery. Fix: Error in GameComponent_PawnDuplicator when running without Anomaly. Fix: LanguageWorker_Italian missing a null check in WithIndefiniteArticle method. Fix: Techprints in loot (e.g. ancient danger) don't respect techprint commonality. Fix: Possible error if a ritual spot is deleted while a ritual is in progress. Fix: Gravship launch ritual not added retroactively to saves. Fix: Ghouls couldn't right-click-use serums, and mechs could erroneously use them via the gizmo. Fix: Metalhorror fifth timer not respecting VTR, causing gray flesh to take much longer to spawn. Fix: Error attempting to generate creepjoiner relations. Fix: Z-Clipping with some world object textures. Fix: Raided thought not getting applied in some quests. Fix: Gravcore quest sites were not settleable (not retroactive). Fix: Maps weren't considered a player home if a gravship landed on it after it had already generated. Fix: Several issues with transporting fleshmass hearts on gravships. Fix: Infant illness doesn't change phases due to an oversight. Fix: Labyrinth teleporting targets to non-origin maps if origin Obelisk was destroyed. Fix: Pawns getting stuck when running while on...",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1815034432907541",
-      "source_type": "manual",
-      "keywords": [
-        "bug",
-        "fix",
-        "mod",
-        "ui",
-        "quest"
       ]
     }
   ]
