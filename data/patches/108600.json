@@ -1,8 +1,25 @@
 {
   "appid": 108600,
-  "generated_at": "2026-12-04T04:27:46.924Z",
+  "generated_at": "2026-12-05T12:07:43.054Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-108600-1851095567577346",
+      "appid": 108600,
+      "title": "42.23.0-RC2 Pre-Release",
+      "version_detected": "42.23.0-RC2",
+      "date": "2026-12-04T10:28:00.000Z",
+      "type": "hotfix",
+      "content": "While this update should not break saves, if you encounter any bugs please ensure you can replicate them on a fresh save with no mods installed before reporting them to our team here. CHANGES Added support for a `renamedFromId` entry in `mod.info`. Mods can now specify a previous mod ID to use as a fallback when reading ModStorage files, allowing existing stored data to be carried over when changing a mod's ID. Fixed an issue that caused players to be kicked from multiplayer servers when chambering a round in firearms that use magazines As always, discussions regarding this update can be found pinned to the Project Zomboid Discussions Forums here.",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577346",
+      "source_type": "manual",
+      "keywords": [
+        "bug",
+        "fix",
+        "multiplayer",
+        "mod"
+      ]
+    },
     {
       "id": "steam-news-108600-1850460852999664",
       "appid": 108600,
@@ -180,23 +197,6 @@
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840310314341636",
       "source_type": "manual",
       "keywords": []
-    },
-    {
-      "id": "steam-news-108600-1840310314339441",
-      "appid": 108600,
-      "title": "42.20.2 STABLE Hotfix Released",
-      "version_detected": "42.20.2",
-      "date": "2026-08-05T15:05:38.000Z",
-      "type": "hotfix",
-      "content": "While this update should not break saves, if you encounter any bugs please ensure you can replicate them on a fresh save with no mods installed before reporting them to our team here. TECHNICAL/DEBUG Fixed percent symbol handling in files Mods should use %% to display % characters A temporary workaround was implemented to allow both methods of processing, however mod makers should update their mods to use %% to display % characters going forward as this workaround will be removed in a future unstable update Error logs will be populated highlighting the error so mod makers can see what needs to be updated going forward Fixed quick tips displaying % as %% Added memory debug-information when showing fps debug info As always, discussions regarding this update can be found pinned to the Project Zomboid Discussions Forums here.",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840310314339441",
-      "source_type": "manual",
-      "keywords": [
-        "bug",
-        "fix",
-        "mod",
-        "ui"
-      ]
     }
   ]
 }
