@@ -1,8 +1,27 @@
 {
   "appid": 1091500,
-  "generated_at": "2026-12-07T13:41:12.955Z",
+  "generated_at": "2026-12-08T14:35:43.116Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-1091500-1851095567590846",
+      "appid": 1091500,
+      "title": "Patch 2.51 hits Cyberpunk 2077!",
+      "version_detected": "2.51",
+      "date": "2026-12-08T11:11:12.000Z",
+      "type": "hotfix",
+      "content": "Gotta keep that shiny chrome of yours up-to-date, chooms!Patch 2.51 for Cyberpunk 2077 is now available and brings a range of fixes and improvements across Night City. These include adjustments to Iconic weapons and dual wielding, improvements to cross-platform mod support and the addition of over 70 new mods, fixes for various quests and open-world activities, visual and UI enhancements, and general stability and performance improvements.Wanna learn more? Use your fancy optics and scan through the list of most important changes below:GameplayThe Boar Carver knife is now an Iconic weapon with a unique effect.Adjusted Sihil's Iconic effect. All attacks now deal increased damage to enemies crippled by Boar Carver rather than those affected by a quickhack.Players who previously got rid of the old Boar Carver knife will receive a replacement.Added a dedicated slot for the Boar Carver knife in V's apartment stash.Fixed an issue where some cyberware bonuses were not applied correctly.The Cellular Adapter Cyberware tooltip now correctly indicates that it requires the Built Different perk.Fixed an issue where unintended weapons could be equipped in Dual Wielding slots after switching weapons while in a vehicle.Fixed an issue where the first-time Dual Wield animation wouldn't occur if either of the weapons had already shown their first-time use animations when equipped individually.Limited the fire rate of weapons when they are dual-wielded.Fixed an issue where the weapon sway effect was missing on certain weapons.Added a cooldown to the Heywood Hurricane attack from the Double Trouble perk.ModsFixed an issue where, under specific circumstances, unmodded saves could be incorrectly marked as modded.Added the Clear Mod Data button (previously only available only on Nintendo Switch 2) to other platforms. You can use it to resolve recurring issues with downloading mods. The option is available under Settings → Gameplay.Previously downloaded mods will now be properly disabled when user-generated content is blocked in the console's settings.Fixed an issue where uninstalling mods that altered or replaced assets could cause the original game textures to be missing.Fixed an issue...",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567590846",
+      "source_type": "manual",
+      "keywords": [
+        "performance",
+        "stability",
+        "fix",
+        "content",
+        "mod",
+        "ui"
+      ]
+    },
     {
       "id": "steam-news-1091500-1850460852989830",
       "appid": 1091500,
@@ -156,21 +175,6 @@
         "mod",
         "ui",
         "quest"
-      ]
-    },
-    {
-      "id": "steam-news-1091500-1789580505302900",
-      "appid": 1091500,
-      "title": "Patch 2.21",
-      "version_detected": "2.21",
-      "date": "2025-01-23T11:05:43.000Z",
-      "type": "hotfix",
-      "content": "This update adds support for DLSS 4 on PC and introduces various fixes, notably to Photo Mode. For details, check the full list of changes below: Photo Mode Nibbles and Adam Smasher can now be spawned while V is in the air or in water. Fixed the Facial Expression option for Adam Smasher. Fixed an issue where Adam Smasher's glowing chest cyberware was missing. Fixed an issue where, if Johnny's Alternate Appearance was enabled, both options to spawn him (default and alternate) resulted in the alternate look. Characters spawned while V is in the air or in water will no longer snap to the ground. Characters will now be properly saved in presets. Spawned characters will now be visible after adding a background. V's rotation and position will now be properly saved in presets. Fixed an issue where adjusting the Up/Down slider for V wouldn't change their position between certain values. NPCs that turn invisible after disabling the Surrounding NPCs option will no longer have collision. Fixed an issue where loading a preset could cause additional light sources to appear even when disabled, or spawn them in incorrect positions. Fixed an issue where the camera could get stuck on walls after setting Full Collision to ON. Fixed an issue where camera settings would only apply after loading a saved preset twice. Enabling a background will no longer change camera position. Rotating the camera will now work properly with a background enabled. Fixed an issue where the prompts for Move Camera and Rotate Camera would appear when the camera cannot be moved (e.g. when using the First-Person Perspective camera). Fixed an issue where it wasn't possible to move the camera after spawning a character while highlighting the Edit Character option. Disabling Chromatic Aberration in the Graphics settings will no longer affect the ability to adjust it. Fixed an issue where some items in scenes disappeared after setting the Surrounding NPCs option to OFF. Fixed an issue where enabling PhysX Cloth would unfreeze NCPD vehicles. The rule of thirds grid will now properly adapt to the selected aspect ratio. Fixed an issue where the image in a SmartFrame wouldn't be visible if accessed while V was not...",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1789580505302900",
-      "source_type": "manual",
-      "keywords": [
-        "fix",
-        "mod"
       ]
     }
   ]

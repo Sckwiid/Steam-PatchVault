@@ -1,8 +1,26 @@
 {
   "appid": 739630,
-  "generated_at": "2026-12-07T13:41:12.955Z",
+  "generated_at": "2026-12-08T14:35:43.116Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-739630-1851095567591013",
+      "appid": 739630,
+      "title": "Phasmophobia v0.21.0.0 - December Update Patch Notes",
+      "version_detected": "21.0.0",
+      "date": "2026-12-08T12:00:48.000Z",
+      "type": "hotfix",
+      "content": "Welcome back, Ghost Hunters. Today, we have released the last Phasmophobia update for 2026, featuring two major content drops; the 42 Edgefield Road rework and our Player Character Visual Update (featuring lots of new cosmetic options), as well as the return of the seasonal Winter’s Jest event. This update is out now for all platforms. 42 Edgefield Road ReworkThis cozy house turned into something much more than a home for the living... 42 Edgefield Road has received a fresh coat of paint, sporting a complete visual overhaul with all new assets, interactable props to play with, and secrets to discover. The base layout remains similar, but several areas including the basement and kitchen have been redesigned to improve the experience in a way that creates unique moments and character for each location. Player Character Visual Update We're continuing our work to improve the player expression and experience in Phasmophobia by launching our biggest update to character customisation to date, building on the new improved character visuals in the Resonance update. New shaders and materials for all bodies, clothes, eyes, and hair have been added to raise the quality bar of the character models, and each character face has been improved to ensure that all the base player models are more unique from each other. A new UI overhaul has been implemented to help navigate all the new cosmetic items and their colour/texture options, get out there and rock that chique cowboy-hat/striped cardigan combo! Winter's Jest 2026 Krampus returns this holiday season, have you been naughty or nice this year? Earn points throughout the event and claim new cosmetic rewards when the community goal has been reached. As long as you have contributed points during the Winter's Jest 2026 event, and the community goal has been reached, you'll be able to claim the rewards when you next play even if the event is over. General Fixes Fixed an issue that caused the Colour Blind Mode to not work correctly. Fixed an issue where new players were receiving the Phasmophobia by Alan Wake event ID Card & Badges despite the event having finished. Fixed an issue that caused the Tripod entry to be missing in quic...",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591013",
+      "source_type": "manual",
+      "keywords": [
+        "fix",
+        "content",
+        "mod",
+        "ui",
+        "event"
+      ]
+    },
     {
       "id": "steam-news-739630-1850460853003813",
       "appid": 739630,
@@ -161,23 +179,6 @@
       "keywords": [
         "fix",
         "multiplayer",
-        "event"
-      ]
-    },
-    {
-      "id": "steam-news-739630-1843481262691864",
-      "appid": 739630,
-      "title": "Phasmophobia v0.19.0.1 - Patch Notes",
-      "version_detected": "19.0.1",
-      "date": "2026-09-10T11:04:16.000Z",
-      "type": "hotfix",
-      "content": "Welcome back, Ghost Hunters. We’ve got an update for you.Today, we have released an update for Phasmophobia to address several issues that were raised following our latest Quality of Life update. Thank you to everyone who has helped with information and feedback to help us identify and fix these bugs. Our next update following this will be our transition to Unity 6. This will be releasing in November, which is just a little shift from our original aim of October. We’ll be talking in more detail about this update as well as our cosmetics update in an upcoming Development Preview. Rest assured, our Crimson Eye event is still scheduled for October. More on that at a later date too.Full patch notes for today’s release can be found below:NewAdded a VR Belt Offset option to adjust the height to be either lower or higher. Added more props and fingerprint interactions to Prison Entrance to assist with Ghost identification.ChangeAdjusted the position of the VR player’s hand to be a more comfortable position for the following equipment:Tier 1 D.O.T.S Projector.All Tiers of Flashlights.All Tiers of Photo Cameras.All Tiers of Video Cameras.More equipment will be improved with future updates.FixesFixed an issue that caused several cosmetic items to cover the Watch.Note: The Female Hooded Denim jacket will still overlap the Watch slightly. This will be addressed in a future update.Fixed an issue that prevented several achievements completing and being awarded despite the player being on a custom difficulty with a multiplier of 0.Fixed an issue that caused correct Evidence to be crossed out after using the ‘I Wish For Knowledge’ wish with the Monkey Paw.Fixed an issue that caused various Ouija Board animations and interactions to break if the player opened the Journal during an answer.Fixed an issue that prevented the Video Camera from being picked up off a Tripod by other players if another player had placed the Tripod.Fixed an issue that prevented the Nell’s Diner safe from opening despite the correct code being entered.Fixed an issue that caused Hiding Spots on Prison Restricted being unblocked despite No Hiding Spots being set.Fixed an issue that caused a Video Camera’s sc...",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262691864",
-      "source_type": "manual",
-      "keywords": [
-        "bug",
-        "fix",
-        "ui",
         "event"
       ]
     }
