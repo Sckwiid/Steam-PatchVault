@@ -1,8 +1,40 @@
 {
   "appid": 108600,
-  "generated_at": "2026-12-08T14:35:43.116Z",
+  "generated_at": "2026-12-09T16:55:27.411Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-108600-1851729137110835",
+      "appid": 108600,
+      "title": "42.23.0-RC3 Pre-Release",
+      "version_detected": "42.23.0-RC3",
+      "date": "2026-12-09T15:26:48.000Z",
+      "type": "hotfix",
+      "content": "While this update should not break saves on 42.23.0-RC2, if you encounter any bugs please ensure you can replicate them on a fresh save with no mods installed before reporting them to our team here.CHANGESFixed an issue when using the 'Walk To' command that prevented doors from closing with the 'E' key.Fixed an issue where using the 'Disassemble' command would not return various items - e.g. disassembling a door would not produce doorknobs and door hinges.Updates to mod_storage - if you are a mod creator, please review! As always, discussions regarding this update can be found pinned to the Project Zomboid Discussions Forums here.",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110835",
+      "source_type": "manual",
+      "keywords": [
+        "bug",
+        "fix",
+        "mod",
+        "event"
+      ]
+    },
+    {
+      "id": "steam-news-108600-1851095567592601",
+      "appid": 108600,
+      "title": "Update on Build 41 and ‘back-up’ betas",
+      "version_detected": "41.78.21",
+      "date": "2026-12-08T18:34:32.000Z",
+      "type": "content",
+      "content": "We will soon be removing Build 41 as a direct Steam Beta option (specifically Build 41.78.21, listed on Steam as “legacy41”).If you’re playing the Stable version of Project Zomboid (the default setting in Steam and GOG) this doesn’t directly affect you. If you are playing Build 41, we wanted to explain our reasoning.We know some players still enjoy Build 41, and have understandably become accustomed to it, along with the Build 41 mods that you (and we) have relished over the years.Build 41 was a huge moment for us as a studio, and we’re sorry to see it go - but we can’t maintain it forever, which we explain in more detail below. We wanted to give you a heads up so you know what is going to happen, and so it won’t come as a shock.WHY REMOVE BUILD 41?Two main reasons.Firstly, due to its age Build 41 is increasingly difficult for us to maintain - especially if we need to keep it secure, which is a priority for us as a studio.Since Build 41 first came out our development tools, infrastructure, dependencies, and internal build process has changed dramatically. These were changes we had to make, using more modern techniques and systems, and were necessary for us to continue developing and supporting Project Zomboid into the future. We have improved our development process considerably, but this also means that maintaining Build 41 now relies on legacy systems that are no longer part of our normal workflow. To continue to maintain it, we’d have to dedicate far more time than we normally would on updating current builds.While keeping an older version open to maintenance we must consider its compatibility with changes to our development environment, dependencies, and build systems, as well as ensure that the versions we distribute remain functional and safe. As our development infrastructure continues to evolve, the effort required to maintain these older systems and keep them safe only increases - and leaving a door open to it holds us back. Secondly, as you’re probably aware, the advent of AI and LLM based coding tools has dramatically changed software development and, unfortunately, cybersecurity. In this new internet landscape security updates to our own development ...",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592601",
+      "source_type": "manual",
+      "keywords": [
+        "mod",
+        "ui"
+      ]
+    },
     {
       "id": "steam-news-108600-1851095567577346",
       "appid": 108600,
@@ -166,37 +198,6 @@
         "fix",
         "mod"
       ]
-    },
-    {
-      "id": "steam-news-108600-1840944183785895",
-      "appid": 108600,
-      "title": "42.20.3 STABLE Hotfix Released",
-      "version_detected": "42.20.3",
-      "date": "2026-08-17T12:18:24.000Z",
-      "type": "hotfix",
-      "content": "While this update should not break saves, if you encounter any bugs please ensure you can replicate them on a fresh save with no mods installed before reporting them to our team here. MP Improved server player limit handling, including support for up to 254 players and administrator access when servers are full Fixed an issue that would cause the client to hang on \"Loading Map\" forever FIXES Addressed multiple causes of a memory leak that could lead to performance degradation and crashes over time If you continue to encounter an out of memory error in a new save, please submit a bug report with your logs and profiler video from debug so the team can investigate Implemented several memory optimisations Reduced instances of black and gray boxes appearing when travelling quickly through the world Additional causes of this issue are still being investigated and will be addressed in a future update Fixed issues that could cause errors during lighting updates. As always, discussions regarding this update can be found pinned to the Project Zomboid Discussions Forums here.",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183785895",
-      "source_type": "manual",
-      "keywords": [
-        "performance",
-        "bug",
-        "fix",
-        "mod",
-        "ui",
-        "crash"
-      ]
-    },
-    {
-      "id": "steam-news-108600-1840310314341636",
-      "appid": 108600,
-      "title": "Show your Spiffo’s pride, and help us fundraise",
-      "version_detected": "",
-      "date": "2026-08-06T12:06:57.000Z",
-      "type": "minor",
-      "content": "\"Welcome to Spiffo’s, how can we serve you today?\"Today we're launching our latest collaboration with the wonderful humans at Makeship. Here’s what’s on the menu:A Chef Spiffo plushie, with that cheeky raccoon looking as happy as can be in his adorable chef’s outfit!Our Spiffo's Restaurant Pin Collection, featuring:A Spiffo’s logo pin ( © Spiffo’s Corporation, 1993) created with a special “layered” effectA ‘Happy Birthday Spiffo’ pinA ‘Spiffo gets his burger on’ pinAnd last but not least, an official keychain with a delightful plushie version of the, uh, Spiffo part of Spiffo’s logo, seen here with all these other exciting official items!Be the envy of your friends! Represent your corporate allegiance with pride! All hail Spiffo!FUNDRAISINGOnce again (and thanks to the generous accountants at the Spiffo’s Corporation), all of our proceeds from this campaign will be donated to Mary’s Meals, a charity dedicated to providing nutritious meals to hungry schoolchildren all around the world.When we last launch, we raised more than $180,000 (USD) to support the amazing and important work of Médecins Sans Frontières with ‘Brawler Spiffo’. Can Chef Spiffo take us even higher? We hope so!Don’t delay! Shop Spiffo’s today!Visit Makeship for Spiffo's merch",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840310314341636",
-      "source_type": "manual",
-      "keywords": []
     }
   ]
 }
