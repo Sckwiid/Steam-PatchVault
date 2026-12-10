@@ -1,8 +1,25 @@
 {
   "appid": 108600,
-  "generated_at": "2026-12-09T16:55:27.411Z",
+  "generated_at": "2026-12-10T18:25:57.640Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-108600-1851729137115486",
+      "appid": 108600,
+      "title": "42.23.0-RC4 Pre-Release",
+      "version_detected": "42.23.0-RC4",
+      "date": "2026-12-10T17:27:38.000Z",
+      "type": "hotfix",
+      "content": "A note on the Pre-Release branch and RCs (Release Candidates), as we did just release an RC yesterday...! Remember this is an update to the Pre-Release branch only; it does not affect the Stable branch, which is the default branch you play Project Zomboid on.Quick releases should be expected for the Pre-Release branch, which is there to help us test, discover issues and get feedback from you about changes. We would not advise playing for a long period on Pre-Release, and if you jump in to check things out, make use of the -debug command in Steam to activate the Debug mode. This will allow you to cheat, add equipment and so on to help test.If you do have a save on Pre-Release, even if just for testing RC3/RC2 of this build, we don't anticipate it will have issues updating to RC4. If you do encounter any bugs please ensure you can reproduce them on a fresh save, with no mods installed, before reporting them to our team here.All of the changes and updates made in multiple RCs are bundled together for the final release of the next update, in this case the forthcoming 42.23.0 Stable. We expect the Stable release to be relatively soon, so if you are a mod creator, please check your mod(s) on Pre-Release, especially with some of the changes made in RC3 (and now RC4).CHANGESFixed an issue where sound effects could cut out intermittently, especially when lots of zombies were present.More updates to mod_storage; if you had issues with yesterday's RC3 changes, we encourage you to check again. Feedback is always welcome in the Modding section of our Discord.To help organization, discussions regarding this update can be found pinned to the Project Zomboid Discussions Forums here.",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115486",
+      "source_type": "manual",
+      "keywords": [
+        "bug",
+        "fix",
+        "mod",
+        "ui"
+      ]
+    },
     {
       "id": "steam-news-108600-1851729137110835",
       "appid": 108600,
@@ -181,22 +198,6 @@
       "keywords": [
         "fix",
         "ui"
-      ]
-    },
-    {
-      "id": "steam-news-108600-1842212951296601",
-      "appid": 108600,
-      "title": "42.20.4 STABLE & 42.19.2 UNSTABLE & 41.78.21 LEGACY Hotfixes Released",
-      "version_detected": "42.20.4",
-      "date": "2026-08-26T11:12:26.000Z",
-      "type": "hotfix",
-      "content": "While this update should not break saves, if you encounter any bugs please ensure you can replicate them on a fresh save with no mods installed before reporting them to our team here. FIXES Fixed security vulnerabilities. Mod makers should be aware that as part of this fix, the loadstring and loadstream methods have been removed. If your mods used these methods you will need to update your mods. If you were using these methods to execute code sent from the server, then you will need to create the necessary methods and call them by sending the appropriate commands. If you are unable to replace these methods in your case, please report the issue in the #mod_portal channel of The Official Project Zomboid Discord server, explaining how you were using them As always, discussions regarding this update can be found pinned to the Project Zomboid Discussions Forums here.",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842212951296601",
-      "source_type": "manual",
-      "keywords": [
-        "bug",
-        "fix",
-        "mod"
       ]
     }
   ]
