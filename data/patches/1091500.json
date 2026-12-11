@@ -1,8 +1,20 @@
 {
   "appid": 1091500,
-  "generated_at": "2026-12-10T18:25:57.640Z",
+  "generated_at": "2026-12-11T19:44:53.298Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-1091500-1851729137117309",
+      "appid": 1091500,
+      "title": "Welcome to Cyberpunk: Night City Stories",
+      "version_detected": "",
+      "date": "2026-12-11T03:25:51.000Z",
+      "type": "content",
+      "content": "In Night City, every body has a story.Set in the world of Cyberpunk 2077, this brand-new animated anthology tells eight standalone stories from different perspectives across Night City, exploring the hopes, dreams, intimacy, and devastation that underpins life in the dark future. From visionary directors, animation studios from around the world, and Hugo Award-Winning Writer Bartosz Sztybor, each episode of Cyberpunk: Night City Stories brings its own unique visual style, giving a whole new look at what everyday life is like in the City of Dreams.Night City Stories hits Netflix in 2027.Featuring: “I’m Afraid Of Americans (V1 Edit)” performed by David Bowie, courtesy of RZO Music.",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137117309",
+      "source_type": "manual",
+      "keywords": []
+    },
     {
       "id": "steam-news-1091500-1851095567590846",
       "appid": 1091500,
@@ -158,23 +170,6 @@
       "source_type": "manual",
       "keywords": [
         "ui"
-      ]
-    },
-    {
-      "id": "steam-news-1091500-1805431065307946",
-      "appid": 1091500,
-      "title": "Update 2.3 Patch Notes",
-      "version_detected": "2.3",
-      "date": "2025-07-16T16:12:38.000Z",
-      "type": "hotfix",
-      "content": "Update 2.3 lands tomorrow! Experience Night City in a whole new way — this patch introduces 4 new vehicles, the AutoDrive feature, self-driving Delamain cabs and more! It also contains updates for CrystalCoat™ and Photo Mode, as well as support for AMD FSR 3.1 Frame Generation, Intel XeSS 2.0 and HDR10+ Gaming, among others.Update 2.3 also brings Cyberpunk 2077 to a whole new platform: Mac with Apple silicon! If you already own the game on Steam, you can play it on your compatible device. To find out whether your Mac can run Cyberpunk 2077, please check the official requirements.Read the list of changes for more info:VehiclesAdded 4 new vehicles, including several Side Jobs tied to acquiring them:Yaiba ARV-Q340 SemimaruReward from a new side job (to unlock, complete The Hunt and The Beast In Me).An additional side job unlocks the CrystalCoat™ feature for it.Rayfield Caliburn \"Mordred\"Reward from a new side job (to unlock, complete The Beast in Me: Badlands, The Beast in Me: Santo Domingo, Transmission, and Search and Destroy).\"Yaiba ASM-R250 MuramasaReward from a new side job (to unlock, purchase 1 Yaiba vehicle, purchase at least 3 vehicles through AUTOFIXER, and complete Reported Crime: You Play with Fire...).If you fail the side job, the vehicle can later be purchased through AUTOFIXER.Chevillon Legatus 450 AquilaAvailable for purchase on AUTOFIXER.Introducing AutoDrive! This cutting-edge, autonomous driving feature will take you to your chosen destination (i.e. job objective or placed pin on the map). If you have no set destination, it will take you on a leisurely ride through the streets of Night City. Simply hop in any of your vehicles, make sure you're on a road, and hold G (PC) / Left Stick (consoles) to activate. This feature is disabled when you enter combat or when your vehicle is heavily damaged.Implemented Cinematic Camera for AutoDrive. Hold Q (PC) / D-Pad Right (consoles) to activate. Sit back and enjoy cinematic views of Night City as you cruise toward your destination.Self-driving Delamain cabs are now available on demand! Simply open the menu to call vehicles, then select \"Delamain Cab\" from the list to request a ride. This feature unlocks afte...",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1805431065307946",
-      "source_type": "manual",
-      "keywords": [
-        "fix",
-        "mod",
-        "ui",
-        "quest"
       ]
     }
   ]
