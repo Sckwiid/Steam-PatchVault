@@ -1,8 +1,26 @@
 {
   "appid": 108600,
-  "generated_at": "2026-12-11T19:44:53.298Z",
+  "generated_at": "2026-12-12T18:25:22.492Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-108600-1851729137121137",
+      "appid": 108600,
+      "title": "Prepping for 42.23 Stable",
+      "version_detected": "42.23",
+      "date": "2026-12-11T20:18:46.000Z",
+      "type": "hotfix",
+      "content": "Hello Survivors!After some time in our Pre-Release branch, we are planning on releasing the 42.23 update to Stable before our studio Christmas break, likely early next week. If you’re playing the ‘vanilla’ base game, you’re all set - go check out details on the new challenge content, our various other updates and fixes. Everyone else, read on!Mod creators: last chance to update modsIn our recent two Release Candidate builds (RCs), specifically 42.23.0-RC3 and 4, we made changes to how our new mod_storage structure works. We’ve heard some feedback on these, but there’s still time to give more, either in Discord or via our forums.If you currently maintain a mod, we’d strongly recommend you check out the Pre-Release branch this weekend (on 42.23.0-RC4) to see if you need to make updates to your mod(s). If you want some help figuring out changes, our Discord has plenty of other modders in our dedicated channels you can connect with, and studio members check that too.We know you might normally wait until an update moves to Stable, but we're trying to help you get ahead here; beyond leaving 42.23.0 in Pre-Release longer than usual, we wanted to mention this one more time, so you don’t get (more) swamped by update requests.Mod-heavy players: prepare earlyWe always try to make sure saves don’t become unplayable after an update, and we have done extensive QA testing on the base game to ensure default 42.22 saves will convert cleanly to 42.23. If you play with no mods, or very few mods, you should be just fine.If however you’re running a lot of mods, we’re giving you a heads-up here to get ready for 42.23 moving to Stable. While we’ve tried to give mod creators extra time to be ready, it’s likely some mods won’t be there on day one. If you want to continue playing 42.22 while waiting for a favourite mod to update, we’d suggest that you play in Offline Mode and stop the Project Zomboid client from updating automatically.To do this, login to Steam (this should be before 42.23 is deployed - this weekend to be safe) and select “Go Offline” under the Account menu. You may need to restart Steam for this to take effect.Next, right click Project Zomboid in your Steam Library and ...",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137121137",
+      "source_type": "manual",
+      "keywords": [
+        "fix",
+        "content",
+        "mod",
+        "ui",
+        "quest"
+      ]
+    },
     {
       "id": "steam-news-108600-1851729137115486",
       "appid": 108600,
@@ -182,21 +200,6 @@
         "bug",
         "fix",
         "mod",
-        "ui"
-      ]
-    },
-    {
-      "id": "steam-news-108600-1844751498218925",
-      "appid": 108600,
-      "title": "Re-population of the Dead: Build 42.21 Unstable Released",
-      "version_detected": "42.21",
-      "date": "2026-09-23T16:08:16.000Z",
-      "type": "hotfix",
-      "content": "{STEAM_CLAN_IMAGE}/4460946/3ab5ae515b648cc78730233a9d4d103ccae889a8.png Hello Survivors! We’re back, and we have a new update, which is now available to play and test on the Unstable branch on Steam. As our first incremental update post-Build 42, this update contains fixes and updates for a whole bunch of things, and we’d love your feedback on them. How to update your Project Zomboid game client to access Unstable 1. Right-click Project Zomboid in your Steam Library. 2. Select “Properties”. 3. Under “Game Versions & Betas” select “Unstable”. {STEAM_CLAN_IMAGE}/4460946/f6e3f5b10e52b75e8fb54e02536be214f579cc74.jpg Existing savegames on Build 42.20.4 should not be affected by this update, however, if you want to test 42.21 with an existing save, we highly recommend manually backing up your save before attempting to play it on the Unstable branch. If you do discover issues with an existing savegame, please let us know via the forums. What’s in this update? 42.21 is an incremental update and has a lot of fixes, but also a few gameplay improvements. These are relatively minor, but hopefully will improve your “quality of survival” in your personal zombie apocalypse. Below are some highlights; for a complete set of changes and fixes, check out the full update notes on our forums. Big Ticket Items Fix: As many will know, we had an issue in which zombies would disappear after a player left and re-entered a “chunk” of the game world; this was particularly obvious in larger zombie population games and as such impacted a lot of our hardcore players. This has now been fixed in both SP and MP. It was a tricky fix for us to pin down and remedy at its root, but is now ready to face the hordes via the Unstable branch. Fix: Issues of zombie duplication in MP have also been tackled, and we’d ask you to be on the look out for any other instances you spot once Unstable is live. Updated: A common piece of feedback since the launch of B42 Stable has been the new ‘XXL trees’ occasionally getting in the way of the player – especially when driving. 42.21 contains changes to the XXL tree cutaway behaviour: they now cutaway better for players in vehicles, they no longer hide houses and furn...",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498218925",
-      "source_type": "manual",
-      "keywords": [
-        "fix",
         "ui"
       ]
     }
