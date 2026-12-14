@@ -1,8 +1,25 @@
 {
   "appid": 108600,
-  "generated_at": "2026-12-13T17:55:35.318Z",
+  "generated_at": "2026-12-14T19:30:30.921Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-108600-1851729137129494",
+      "appid": 108600,
+      "title": "Build 42.23 Released",
+      "version_detected": "42.23",
+      "date": "2026-12-14T14:41:53.000Z",
+      "type": "hotfix",
+      "content": "Hello Survivors! Today we’re updating Build 42 to Build 42.23, which we hope will be the last major update of 2026. This update went into our Pre-Release branch at the end of November, so you may have had a chance to play it already, but if you haven’t, we’ve recapped all the new content, changes and fixes below. Updating an existing save Build 42.23 has been tested by our team for compatibility with existing, unmodded Build 42.22 saves and should work without issue. When loading a previous save for the first time, an automatic backup is created for it; you may also want to make a manual backup. We deploy to our Pre-Release branch to allow for mod creators to check the build and if necessary, make updates to their mods. Build 42.23 did contain some important changes for mod creators, but many smaller, LUA-based mods should work fine with it. However given the near-infinite number of potential mod combinations, we cannot guarantee this. If you use mods that have unsupported Java components, they are more likely to be affected. We deployed this build in our Pre-Release branch early and kept it live longer than average, so hopefully your favorite mods have been updated; if not, be polite to mod creators when asking for an update. No 42.22 back-up branch As we’ve mentioned recently, along with software developers worldwide, we’ve recently been dealing with more security vulnerabilities than ever. Because of changes made in Build 42.23 to address some complex vulnerabilities, we’re unable to provide a back-up branch of 42.22 due to security concerns. We know this is very annoying, especially if you’re waiting for specific mods to be updated. Thank you to the following community members for their help identifying and eliminating these security vulnerabilities; their help keeps the Project Zomboid community safe and secure. bloop101 Calvy lingeranr ar2em1s Legacy and back-up branches With the release of Build 42.23, we are shutting down several earlier branches of the game. This is being done due to the above issue of security vulnerabilities, and also to allow the team to focus solely on updating the main game going forward. We talked about this in detail in an earlie...",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129494",
+      "source_type": "manual",
+      "keywords": [
+        "fix",
+        "content",
+        "mod",
+        "ui"
+      ]
+    },
     {
       "id": "steam-news-108600-1851729137121137",
       "appid": 108600,
@@ -182,23 +199,6 @@
       "source_type": "manual",
       "keywords": [
         "content",
-        "mod",
-        "ui"
-      ]
-    },
-    {
-      "id": "steam-news-108600-1844751498231307",
-      "appid": 108600,
-      "title": "Build 42.21 Stable Released",
-      "version_detected": "42.21",
-      "date": "2026-09-28T12:07:08.000Z",
-      "type": "hotfix",
-      "content": "We released 42.21 into our Unstable beta last Wednesday, and extend our thanks to the community for checking it over and kicking the tires! If you’ve just seen your game updating and want to know what’s new, then read on below. Full patchnotes however can be found here. Going forward, this should be the standard procedure for all releases; a new update goes to Unstable, it’s tested by you, we potentially make more changes, and ultimately the release goes to Stable. In this instance the community did not report any major issues, so the ‘Go’ button is being pressed… today. Main Stuff • We have tackled the worst offending bugs when it came to issues of zombie duplication in MP, and issues in which zombies would disappear after a player left and re-entered a “chunk” of the game world in both SP and MP. These issues were particularly obvious in larger zombie population games and as such impacted a lot of our hardcore players. You should find your game much improved on this count, although there are still some instances of this which we have on our radar and will be fixed in our next update. • A common piece of feedback since the launch of B42 Stable has been the new ‘XXL trees’ occasionally getting in the way of the player - especially when driving. 42.21 contains changes to the XXL tree cutaway behaviour: they now cutaway better for players in vehicles, they no longer hide houses and furniture they overhang, and their overall transparency has been adjusted for better overall visibility. The work in 42.21 will make your life easier, but is a work in progress and will receive more love in future. • In 42.20.4 the “loadstring” and “loadstream” lua methods were disabled to help address security vulnerabilities. After investigating further into the security issue, we’ve decided to re-enable those commands. Sorry for the disruption, modders/server admins! Plus, clearly, much more. As mentioned, the full changelist can be found here on the Indie Stone forums. Big Thanks While we have your attention we also wanted to extend our thanks to Scribl (Boris) and Rasmus Moorats (nnsee) for their aid in flagging security vulnerabilities that were fixed in 42.20.4. We are endlessly ...",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498231307",
-      "source_type": "manual",
-      "keywords": [
-        "bug",
-        "fix",
         "mod",
         "ui"
       ]
