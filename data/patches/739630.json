@@ -1,8 +1,26 @@
 {
   "appid": 739630,
-  "generated_at": "2026-12-17T09:59:33.856Z",
+  "generated_at": "2026-12-18T09:45:55.432Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-739630-1852363463733619",
+      "appid": 739630,
+      "title": "Phasmophobia v0.21.1.0 - Patch Notes",
+      "version_detected": "21.1.0",
+      "date": "2026-12-17T20:34:41.000Z",
+      "type": "hotfix",
+      "content": "Welcome back, Ghost Hunters. Fantastic work surviving Krampus and completing the Winter's Jest Community Goal! The Krampus Watch ID Card & Badge set is now available for all players who log in during the event. General Fixes Fixed an issue that caused a 'Failed to Load il2cpp' error when launching the game on PC. Fixed an issue where changing audio settings cause audio to stop playing or become very quiet. Fixed a visual issue with the My Neighbour the Alien book. Fixed an issue where rapidly changing menus while starting a contract could cause a player to load in stuck in the truck, while one player remains stuck in the lobby. Fixed an issue where the player was able to get a Perfect Investigation Bonus even after dying. Fixed an issue where loading into a Challenge Mode contract could cause items to desync in multiplayer. Location Fixes Fixed an issue where the Candy Canes for Krampus were blocked in the Willow Street Pantry room while playing a difficulty with no Hiding Spots available. Fixed an issue on Brownstone School where crouching next to a blocked hiding spot caused nearby objects to disappear. Fixed an issue on Brownstone School where the Ghost could not see players crouching behind blocked hiding spots. Fixed an unintentional hiding spot behind the curtain in the upstairs hallway on Edgefield Road. Fixed an unintentional hiding spot behind the amp in the garage on Edgefield Road. Fixed an unintentional hiding spot behind the table in the living room on Edgefield Road. Fixed an unintentional hiding spot behind the sink in the bathroom on Edgefield Road. Fixed an unintentional hiding spot behind the locker door in the basement on Edgefield Road. Fixed an issue causing the Bone not to spawn in Winter's Jest version of Nell's Diner. Fixed a lighting issue on the Living Room ceiling on Ridgeview Court. Fixed an issue where the Amp attached to the cassette player in the Edgefield Road garage could not be turned off, continuously triggering the Parabolic Mic and Sound Sensor. Fixed an issue that caused sound to muffle when walking in and out of the garage door on Edgefield Road. Fixed an issue where the large speaker in the left corner of the Edgefield...",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733619",
+      "source_type": "manual",
+      "keywords": [
+        "fix",
+        "multiplayer",
+        "mod",
+        "ui",
+        "event"
+      ]
+    },
     {
       "id": "steam-news-739630-1851095567591013",
       "appid": 739630,
@@ -165,22 +183,6 @@
       "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844115010495294",
       "source_type": "manual",
       "keywords": []
-    },
-    {
-      "id": "steam-news-739630-1844115010489571",
-      "appid": 739630,
-      "title": "Phasmophobia v0.19.0.2 - Patch Notes",
-      "version_detected": "19.0.2",
-      "date": "2026-09-16T16:05:27.000Z",
-      "type": "hotfix",
-      "content": "Welcome back, Ghost Hunters. We’ve got an update for you.Today, we have released an update for Phasmophobia to address two issues that have been raised by the community since the release of our last update.FixesFixed an issue which prevented certain PlayStation 5 and XBOX Series X/S users from entering rooms for Singleplayer and Multiplayer.Fixed an issue that caused player audio to be muffled in Multiplayer if another player dropped the Parabolic Microphone immediately after turning it on.",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844115010489571",
-      "source_type": "manual",
-      "keywords": [
-        "fix",
-        "multiplayer",
-        "event"
-      ]
     }
   ]
 }

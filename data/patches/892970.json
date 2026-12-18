@@ -1,8 +1,20 @@
 {
   "appid": 892970,
-  "generated_at": "2026-12-17T09:59:33.856Z",
+  "generated_at": "2026-12-18T09:45:55.432Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-892970-1852363463731635",
+      "appid": 892970,
+      "title": "Valheim Needs Your Vote!",
+      "version_detected": "",
+      "date": "2026-12-17T18:01:29.000Z",
+      "type": "minor",
+      "content": "First of all we would like to offer our thanks to everyone who nominated us! We're delighted to say that Valheim is now in the final rounds for the Steam Awards for the categories Best Handheld Game AND Best Game You Suck At. If you would like to give us your vote in these categories we would be most honoured. Skål, fellow vikings!",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731635",
+      "source_type": "manual",
+      "keywords": []
+    },
     {
       "id": "steam-news-892970-1850460852999237",
       "appid": 892970,
@@ -179,21 +191,6 @@
         "fix",
         "ui",
         "event"
-      ]
-    },
-    {
-      "id": "steam-news-892970-1843481262695240",
-      "appid": 892970,
-      "title": "Hotfix 1.0.10 & 1.0.12",
-      "version_detected": "1.0.10",
-      "date": "2026-09-11T13:09:02.000Z",
-      "type": "hotfix",
-      "content": "Hello vikings! We’ve got some hotfixes ready for you today, to facilitate your adventures in the tenth world. This includes a bunch of new sounds for the Deep North, and that you can now actually repair your endgame heavy armour. Phew! We do also have some Steam specific fixes, which will arrive to all other platforms shortly as well. But not to worry – even though the fixes are Steam specific, crossplay between all platforms is still fully supported. The fixes include a function to let you opt into using achievements even though you have been blocked from doing so because of previous usage of devcommands. We will leave it to your own judgement whether or not to activate this function – Oden will surely know if you use it dishonourably. May your axes stay sharp! We apologise for the delay with the patch for Switch 2, but now all platforms should be compatible for crossplay again! Patch 1.0.10 – All Platforms* The heavy armour in Deep North can now be repaired * Greydwarf Shamans in Deep North now deal appropriate amounts of damage and healing * Punching no longer removes snow * Landing on snow without directly walking now removes the snow * Various sound effects updated for several creatures and the snow in Deep North Patch 1.0.12 – Steam OnlyThe following fixes are fully crossplay compatible and will be extended to all platforms in an upcoming hotfix, which we're pushing out as soon as possible. * Using the Forge of Potential no longer unlocks recipes that should not be unlocked * Items on armour stands and item stands no longer lose their durability & upgrade level IF the world has not yet been loaded in the 1.0 update (We are however looking into a better fix for this so do not remove high level items (fish, weapons, armour, etc) from your item stands without using backups if you have been playing 1.0!) * Fixed a crash that could trigger when players tried to access a zone that wasn’t loaded * Fixed a problem with banlist and whitelist that made them only compatible with new IDs (e.g. V_123456789) even though they should work with old IDs too (e.g. Steam_123456789) * There is now a popup message to make it more clear when you can receive achievements again af...",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1843481262695240",
-      "source_type": "manual",
-      "keywords": [
-        "fix",
-        "crash"
       ]
     }
   ]
