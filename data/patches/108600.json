@@ -1,8 +1,24 @@
 {
   "appid": 108600,
-  "generated_at": "2026-12-18T09:45:55.432Z",
+  "generated_at": "2026-12-19T09:21:22.814Z",
   "source": "steam-static-db",
   "patches": [
+    {
+      "id": "steam-news-108600-1852363463738480",
+      "appid": 108600,
+      "title": "The Winter of Discount Content",
+      "version_detected": "",
+      "date": "2026-12-18T18:04:37.000Z",
+      "type": "content",
+      "content": "A couple of things happened yesterday that involved us, The Indie Stone. One was planned and expected; the other, not so much.A Winter’s SaleWith the nights drawn in, it’s a great time to curl up with your mouse and the flickering light of a glowing monitor to play some games. That’s why Steam runs a Winter Sale about this time of year, and also why Project Zomboid is in it, at 33% off. Whether you’re picking up one copy for yourself (or a friend) or four copies (for several friends), the same discount applies.The sale runs through January 2nd, so you can always wait for Santa to drop a Steam Gift Card down the chimney for you.If you’re looking for other bargains during the sale, we can happily recommend a few other indie titles by studios we know personally or just admire:And the other thingAlso yesterday we discovered, to our genuine surprise, that we’d been nominated for a Steam Award in the ‘Labo(u)r of Love’ category. It was a surprise because we didn’t mention it once, on this site or elsewhere, so apparently you, players of Steam, nominated us of your own free will.Cue many 😊and 😍 emojis in our internal chat. It’s deeply appreciated to be nominated for something like a Steam Award, especially when our mission is an ongoing one.Sincerely, everyone at the studio massively appreciates your support during this very busy year. We know Project Zomboid isn’t finished, and certainly isn’t perfect. However, with your continuing feedback and with the fevered creativity of our incredible modding community we believe our best days are still ahead - potential zombie apocalypses notwithstanding.With that, all that’s left for us to say is we hope that you get some zombie-killin’ time in as we close out the year, and we’ll see you in 2027.",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738480",
+      "source_type": "manual",
+      "keywords": [
+        "content",
+        "mod",
+        "ui"
+      ]
+    },
     {
       "id": "steam-news-108600-1851729137129494",
       "appid": 108600,
@@ -183,22 +199,6 @@
         "bug",
         "fix",
         "multiplayer",
-        "mod",
-        "ui"
-      ]
-    },
-    {
-      "id": "steam-news-108600-1847286114028340",
-      "appid": 108600,
-      "title": "A Note on Java Mods and Modding",
-      "version_detected": "",
-      "date": "2026-10-21T10:21:01.000Z",
-      "type": "content",
-      "content": "The modding community for Project Zomboid is huge and incredibly diverse, ranging from tiny system changes to massive overhauls. We're endlessly grateful to modders who spend their time making and maintaining mods, whether they're big or small. Recently we've seen an explosion in creativity and potential with mods, with some completely changing the way Project Zomboid is played - a whole new perspective, you might say. This is possible thanks to mods being written in Java, which is the core coding language of Project Zomboid. With the help of Java-based loaders and frameworks, modders can create mods that change the game at a fundamental level and let their imaginations run free. That creativity is exciting, but it is important to understand the risks involved, both for your game and potentially your computer. Download Mods Responsibly As with any third-party software, you should only download and run mods from sources and authors you trust. This applies to all mods, regardless of the coding language they are written in. In the vast majority of cases Java mods require manual installation, ask you to download files from external websites, require a special loader, or generally instruct you to do things beyond simply clicking ‘Subscribe’ on the Steam Workshop. They are, as described, written in Java, the same coding language as Project Zomboid. As such, they are able to change the game’s code directly. This is what allows them to change the game in radical ways, but also means that they can, potentially, be used to create security vulnerabilities. Unlike regular Lua mods, Java mods are outside the “confines” of Project Zomboid’s code. If a Lua mod repaints your house and adds new wallpaper, a Java mod builds a new house nearby - which could even be built without you knowing, and then have an additional, unseen back door. This does not mean all Java mods are inherently malicious, or that installing one will automatically put your computer at risk. However, it does mean that Java mods require a different level of trust. You are not simply installing new game content; you are allowing third-party code to run on your machine. We strongly encourage you to look for mods...",
-      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114028340",
-      "source_type": "manual",
-      "keywords": [
-        "content",
         "mod",
         "ui"
       ]
