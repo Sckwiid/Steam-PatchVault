@@ -1,6 +1,6 @@
 {
   "depotid": "230411",
-  "updated_at": "2026-12-29T10:31:40Z",
+  "updated_at": "2026-12-30T10:24:17Z",
   "manifests": [
     {
       "depotid": "230411",
@@ -1253,6 +1253,14 @@
     {
       "depotid": "230411",
       "manifestid": "3886178187987389038",
+      "source_repo": "Sainan/k25FCdfEOoEJ42S6",
+      "source_type": "github_tree_index",
+      "status": "unverified",
+      "confidence_score": 25
+    },
+    {
+      "depotid": "230411",
+      "manifestid": "8323539751054567337",
       "source_repo": "Sainan/k25FCdfEOoEJ42S6",
       "source_type": "github_tree_index",
       "status": "unverified",

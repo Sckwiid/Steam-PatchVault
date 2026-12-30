@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:31:19.953Z",
+  "generated_at": "2026-12-30T10:23:56.406Z",
   "source": "github_tree_index",
   "partial": true,
   "sources": [
@@ -18,7 +18,7 @@
     {
       "source": "Sainan/k25FCdfEOoEJ42S6",
       "truncated": false,
-      "manifests_found": 1212
+      "manifests_found": 1213
     }
   ],
   "by_depotid": {
@@ -31700,6 +31700,14 @@
       {
         "depotid": "230411",
         "manifestid": "3886178187987389038",
+        "source_repo": "Sainan/k25FCdfEOoEJ42S6",
+        "source_type": "github_tree_index",
+        "status": "unverified",
+        "confidence_score": 25
+      },
+      {
+        "depotid": "230411",
+        "manifestid": "8323539751054567337",
         "source_repo": "Sainan/k25FCdfEOoEJ42S6",
         "source_type": "github_tree_index",
         "status": "unverified",
@@ -761982,5 +761990,5 @@
     ]
   },
   "total_depots": 24699,
-  "total_manifests": 89070
+  "total_manifests": 89071
 }
